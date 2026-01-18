@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="stylesheet" href="style.css">
+		<title>Facebook</title>
+		<style>
+			html,
+			body {
+				height: 100%;
+				margin: 0;
+				padding: 0;
+			}
+
+            .container {
+                width: 80%;
+                margin: 0 auto;
+            }
+
+			table {
+                /* border: 1px solid; */
+				border-collapse: collapse;
+			}
+
+            .header {
+                background-color: #3b5999;
+                color: white;
+            }
+
+            .content {
+                background: linear-gradient(to top, #c4ccdf, #ffffff);
+            }
+
+            .big-button {
+                font-size: larger;
+                padding: 4px 20px;
+                background-color: #68a84a;
+                color: white;
+                border-radius: 8px;                
+            }
+		</style>
+	</head>
+	<body>
+		<table width="100%">
+			<tr>
+				<td class="header">
+                    <table class="container">
+                        <tr>
+                            <td width="60%">
+                                <h1>Facebook</h1>
+                            </td>
+                            <td width="40%">                            
+                                <table width="100%">
+                                    <tr>
+                                        <td>username</td>                                    
+                                        <td>password</td>                                    
+                                        <td></td>                                    
+                                    </tr>
+                                    <tr>
+                                        <td><input type="text" name="" id="" onkeyup="inputKeyUp()"></td>
+                                        <td><input type="password" onkeyup="inputKeyUp()"></td>
+                                        <td><input type="button" value="login" onclick="clickButton()"></td>
+                                    </tr>
+                                    <tr>
+                                        <td></td>
+                                        <td><a href="#" style="color: gray;">Forgotten Password</a></td>
+                                        <td></td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+			</tr>
+			<tr>
+				<td class="content">
+                     <table class="container">
+                        <tr>
+                            <td width="60%">
+                                <h1 style="width: 60%;">Facebook helps you connect and share with the people in your life</h1>
+                                <img src="image.jpeg" alt="">
+                            </td>
+                            <td width="40%">
+                                <h1>Creat an account</h1>
+                                <h3>It's free and always be.</h3>
+
+                                <input type="text" name="first name" id="first name" placeholder="First Name" 
+                                onkeyup="inputKeyUp()">
+                                <input type="text" name="last name" id="last name" placeholder="Last Name" 
+                                onkeyup="inputKeyUp()">
+
+                                <br>
+                                <br>
+
+                                <input type="text" name="Mobile number or email address" id="Mobile number or email address" placeholder="Mobile number or email address" onkeyup="inputKeyUp()">
+
+                                <br>
+                                <br>
+
+                                <input type="text" name="New Password" id="password" placeholder="New Password" 
+                                onkeyup="inputKeyUp()">
+
+                                <br>
+                                <br>
+
+                                <label for="Birthday">Birthday</label>
+                                <br>
+                                <select name="Birthday" id="Birthday">
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                    <option value="4">4</option>
+                                    <option value="5">5</option>
+                                    <option value="6">6</option>
+                                    <option value="7">7</option>
+                                    <option value="8">8</option>
+                                    <option value="9">9</option>
+                                    <option value="10">10</option>
+                                    <option value="11">11</option>
+                                    <option value="12">12</option>
+                                    <option value="13">13</option>
+                                    <option value="14">14</option>
+                                    <option value="15">15</option>
+                                    <option value="16">16</option>
+                                    <option value="17">17</option>
+                                    <option value="18">18</option>
+                                    <option value="19">19</option>
+                                    <option value="20">20</option>
+                                    <option value="21">21</option>
+                                    <option value="22">22</option>
+                                    <option value="23">23</option>
+                                    <option value="24">24</option>
+                                    <option value="25">25</option>
+                                    <option value="26">26</option>
+                                    <option value="27">27</option>
+                                    <option value="28">28</option>
+                                    <option value="29">29</option>
+                                    <option value="30">30</option>
+                                    <option value="31">31</option>
+                                </select>
+
+
+                                <select name="Birthday" id="Birthday">
+                                    <option value="januari">Januari</option>
+                                    <option value="februari">Februari</option>
+                                    <option value="maret">Maret</option>
+                                    <option value="april">April</option>
+                                    <option value="mei">Mei</option>
+                                    <option value="juni">Juni</option>
+                                    <option value="juli">Juli</option>
+                                    <option value="agustus">Agustus</option>
+                                    <option value="september">September</option>
+                                    <option value="oktober">Oktober</option>
+                                    <option value="november">November</option>
+                                    <option value="desember">Desember</option>
+                                </select>
+                                <select name="tahun" id="tahun">
+                                    <option value="2025">2025</option>
+                                    <option value="2024">2024</option>
+                                    <option value="2023">2023</option>
+                                    <option value="2022">2022</option>
+                                    <option value="2021">2021</option>
+                                    <option value="2020">2020</option>
+                                    <option value="2019">2019</option>
+                                    <option value="2018">2018</option>
+                                    <option value="2017">2017</option>
+                                    <option value="2016">2016</option>
+                                    <option value="2015">2015</option>
+                                </select>
+                                <br>
+                                <br>
+                                <input type="radio"> Male
+                                <input type="radio"> Female
+
+                                <p>By clicking Create an account, you agree to our Terms and confirm that you have read our Data Policy, including our cookie Policy. You may receive SMS message notifications from Facebook and can opt out at any time.
+</p>
+                                <input type="button" value="Create an Account" class="big-button" onclick="clickCreate()">
+                                
+                                <p><a href="#">Create a Page</a> for a Celebrity, band and bussiness </p>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+			</tr>
+		</table>
+	<script src="script (1).js"></script>
+    </body>
+</html>
